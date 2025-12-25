@@ -1,0 +1,380 @@
+/* Общие настройки */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: #0a0a0a;
+  color: #f5f5f5;
+  line-height: 1.6;
+}
+
+/* HEADER */
+.hero {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(rgba(10, 10, 10, 0.7), rgba(10, 10, 10, 0.9)),
+              url('https://images.genius.com/9a012d00f10a17dc775a18d62ab3a576.1000x1000x1.png');
+  background-size: cover;
+  background-position: center;
+}
+
+.hero h1 {
+  font-family: 'UnifrakturCook', cursive;
+  font-size: 72px;
+  color: #ff3b3b;
+  margin: 0;
+  text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.8);
+}
+
+.subtitle {
+  margin: 10px 0 30px;
+  color: #ff5e5e;
+  letter-spacing: 3px;
+  font-size: 24px;
+  font-weight: 300;
+}
+
+nav a {
+  color: #f5f5f5;
+  margin: 0 20px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 18px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ff3b3b;
+  background: rgba(255, 59, 59, 0.1);
+}
+
+/* Секции */
+section {
+  padding: 80px 8%;
+  max-width: 1400px;
+  margin: auto;
+}
+
+h2 {
+  font-family: 'UnifrakturCook', cursive;
+  font-size: 48px;
+  color: #ff3b3b;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+h3 {
+  color: #ff5e5e;
+  font-size: 24px;
+  margin: 30px 0 15px;
+}
+
+/* Биография */
+.bio-content {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.bio-photo {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(255, 59, 59, 0.3);
+}
+
+.bio-text p {
+  margin-bottom: 20px;
+  color: #ddd;
+  font-size: 17px;
+}
+
+/* Галерея */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(255, 59, 59, 0.4);
+}
+
+/* Альбомы */
+.albums-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.album-card {
+  background: #1a1a1a;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.album-card:hover {
+  transform: translateY(-10px);
+}
+
+.album-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.album-card h3 {
+  color: #fff;
+  margin: 10px 0;
+  font-size: 22px;
+}
+
+.album-card p {
+  color: #aaa;
+  font-size: 14px;
+}
+
+/* Spotify */
+.spotify-section {
+  margin-bottom: 60px;
+}
+
+.spotify-section h3 {
+  font-family: 'UnifrakturCook', cursive;
+  font-size: 36px;
+  color: #1DB954;
+  margin-bottom: 25px;
+}
+
+.spotify-album {
+  margin-bottom: 40px;
+}
+
+.spotify-album h4 {
+  font-size: 28px;
+  color: #fff;
+  margin-bottom: 15px;
+  padding-left: 10px;
+  border-left: 4px solid #1DB954;
+}
+
+/* Футер */
+footer {
+  background: #050505;
+  padding: 50px 8%;
+  text-align: center;
+}
+
+.footer-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.footer-content p {
+  color: #888;
+  margin: 10px 0;
+}
+
+.social-links {
+  margin-top: 30px;
+}
+
+.social-links a {
+  color: #ff3b3b;
+  margin: 0 15px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  color: #1DB954;
+  text-decoration: underline;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 48px;
+  }
+  
+  .subtitle {
+    font-size: 18px;
+  }
+  
+  nav a {
+    margin: 0 10px;
+    font-size: 16px;
+  }
+  
+  .bio-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .gallery {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  }
+  
+  .albums-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+  
+  h2 {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    height: 70vh;
+  }
+  
+  .hero h1 {
+    font-size: 36px;
+  }
+  
+  section {
+    padding: 50px 5%;
+  }
+  
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Добавьте в конец style.css */
+
+/* Кнопки Spotify */
+.spotify-btn {
+  background: #1DB954;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.spotify-btn:hover {
+  background: #1ed760;
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(29, 185, 84, 0.4);
+}
+
+/* Spotify треки и альбомы */
+.spotify-track, .spotify-album, .spotify-playlist {
+  margin-bottom: 40px;
+  padding: 20px;
+  background: rgba(26, 26, 26, 0.7);
+  border-radius: 15px;
+  border-left: 4px solid #1DB954;
+}
+
+.spotify-track h4, .spotify-album h4, .spotify-playlist h4 {
+  color: #fff;
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+/* Модальное окно для плеера */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.9);
+  animation: fadeIn 0.3s;
+}
+
+.modal-content {
+  background-color: #1a1a1a;
+  margin: 5% auto;
+  padding: 30px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 800px;
+  position: relative;
+  border: 2px solid #ff3b3b;
+}
+
+.close-modal {
+  color: #ff3b3b;
+  float: right;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+  position: absolute;
+  right: 20px;
+  top: 10px;
+}
+
+.close-modal:hover {
+  color: #ff5e5e;
+}
+
+#player-container {
+  margin-top: 20px;
+}
+
+#player-container iframe {
+  border-radius: 12px;
+  min-height: 400px;
+}
+
+/* Примечание Spotify */
+.spotify-note {
+  color: #1DB954;
+  font-size: 14px;
+  margin-top: 20px;
+  opacity: 0.8;
+}
+
+/* Анимация для модального окна */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Для мобильных */
+@media (max-width: 768px) {
+  .spotify-track, .spotify-album, .spotify-playlist {
+    padding: 15px;
+  }
+  
+  .modal-content {
+    width: 95%;
+    margin: 10% auto;
+    padding: 20px;
+  }
+  
+  #player-container iframe {
+    min-height: 300px;
+  }
+}
+
